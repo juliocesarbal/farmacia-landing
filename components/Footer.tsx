@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ContadorVisitas from "./ContadorVisitas";
 
 export default function Footer() {
   return (
@@ -33,6 +34,7 @@ export default function Footer() {
               <li><a href="#servicios" className="hover:text-white">Servicios</a></li>
               <li><a href="#doctores" className="hover:text-white">Doctores</a></li>
               <li><a href="#sistema" className="hover:text-white">El Sistema</a></li>
+              <li><a href="#soporte" className="hover:text-white">Ayuda / FAQ</a></li>
               <li><a href="#contacto" className="hover:text-white">Contacto</a></li>
             </ul>
           </div>
@@ -62,7 +64,10 @@ export default function Footer() {
             © {new Date().getFullYear()} Hospital Escuela de Veterinaria — UAGRM. Todos
             los derechos reservados.
           </span>
-          <span>Proyecto de Taller de Grado · Baldiviezo · Cuéllar</span>
+          <div className="flex items-center gap-4">
+            <ContadorVisitas />
+            <span>Proyecto de Taller de Grado · Baldiviezo · Cuéllar</span>
+          </div>
         </div>
       </div>
     </footer>

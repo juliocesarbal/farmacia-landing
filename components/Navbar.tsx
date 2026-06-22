@@ -10,6 +10,7 @@ const LINKS = [
   { href: "#doctores", label: "Doctores" },
   { href: "#sistema", label: "El Sistema" },
   { href: "#academico", label: "Académico" },
+  { href: "#soporte", label: "Ayuda" },
   { href: "#contacto", label: "Contacto" },
 ];
 
@@ -52,7 +53,7 @@ export default function Navbar() {
             <a
               key={l.href}
               href={l.href}
-              className="px-3 py-2 text-sm font-medium text-white/90 hover:text-white rounded-md hover:bg-white/10 transition"
+              className="px-3 py-2 text-sm font-semibold text-white rounded-md hover:bg-white/15 transition drop-shadow-[0_1px_2px_rgba(0,0,0,0.35)]"
             >
               {l.label}
             </a>
